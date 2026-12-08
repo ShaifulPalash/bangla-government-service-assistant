@@ -20,7 +20,7 @@ rather than guessing.
 > applications or take payments. Please confirm important details on the official websites.
 
 **Live demo:** [bangla-gov-assistant.streamlit.app](https://bangla-gov-assistant.streamlit.app) ·
-**API:** [bangla-gov-api.onrender.com/docs](https://bangla-gov-api.onrender.com/docs) ·
+**API:** [bangla-gov-api-oregon.onrender.com/docs](https://bangla-gov-api-oregon.onrender.com/docs) ·
 **Demo video:** [watch on Google Drive](https://drive.google.com/file/d/1kbLB5gBsy_-OUqhDq6H2tRuWH51kImqw/view?usp=sharing)
 
 > Both services run on free hosting and go to sleep when idle. The first visit can take a minute or two to wake up.
@@ -79,7 +79,7 @@ only: it cannot submit applications or take payments.
 ## Demo
 
 - **Live page:** [bangla-gov-assistant.streamlit.app](https://bangla-gov-assistant.streamlit.app)
-- **Live API documentation:** [bangla-gov-api.onrender.com/docs](https://bangla-gov-api.onrender.com/docs)
+- **Live API documentation:** [bangla-gov-api-oregon.onrender.com/docs](https://bangla-gov-api-oregon.onrender.com/docs)
 - **Video:** [Demo Video](https://drive.google.com/file/d/1kbLB5gBsy_-OUqhDq6H2tRuWH51kImqw/view?usp=sharing)
 
 | | |
@@ -238,7 +238,7 @@ A too-short or too-long question returns 422, and too many requests return 429 w
 make lint          # Ruff checks and format check
 make test          # 397 unit tests
 make hooks         # install the pre-commit hooks
-python scripts/api_smoke.py --url https://bangla-gov-api.onrender.com   # check a running API
+python scripts/api_smoke.py --url https://bangla-gov-api-oregon.onrender.com   # check a running API
 ```
 
 - **CI:** GitHub Actions runs lint, the tests, and a source-registry check on every push.

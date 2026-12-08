@@ -2,7 +2,7 @@
 
 Usage:
   python scripts/api_smoke.py                         # http://localhost:8000
-  python scripts/api_smoke.py --url https://bangla-gov-api.onrender.com
+  python scripts/api_smoke.py --url https://bangla-gov-api-oregon.onrender.com
   python scripts/api_smoke.py --db /tmp/api-test/app.sqlite3   # also inspect the log database
 """
 

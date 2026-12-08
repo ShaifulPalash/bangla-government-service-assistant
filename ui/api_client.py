@@ -11,7 +11,7 @@ from dataclasses import dataclass, field
 
 import httpx
 
-DEFAULT_API_URL = "https://bangla-gov-api.onrender.com"
+DEFAULT_API_URL = "https://bangla-gov-api-oregon.onrender.com"
 FEEDBACK_CATEGORIES = ("accuracy", "incomplete", "outdated", "unclear", "other")
 
 
